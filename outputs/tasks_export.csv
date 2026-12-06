@@ -1,0 +1,77 @@
+id,title,description,category,priority,status,due_date,estimated_minutes,created_at,completed_at
+1,Sleep schedule check,,Health,Medium,Completed,2026-09-27,120,2026-09-22,2026-09-28
+2,Renew subscription,,Personal,High,Completed,2026-10-03,120,2026-09-23,2026-10-05
+3,Send invoice to client,,Work,Low,Completed,2026-10-05,60,2026-09-25,2026-10-01
+4,Fix reported bug,,Work,High,Completed,2026-10-01,30,2026-09-25,2026-09-28
+5,Doctor check-up,,Health,High,Completed,2026-10-02,20,2026-09-29,2026-10-05
+6,Client call follow-up,,Work,High,Completed,2026-10-02,45,2026-10-01,2026-10-01
+7,Sleep schedule check,,Health,Low,Completed,2026-10-15,60,2026-10-03,2026-10-06
+8,Fix reported bug,,Work,High,Completed,2026-10-06,15,2026-10-05,2026-10-06
+9,Client call follow-up,,Work,Medium,Completed,2026-10-12,30,2026-10-05,2026-10-09
+10,Declutter inbox,,Other,Low,Completed,2026-10-19,45,2026-10-06,2026-10-09
+11,Client call follow-up,,Work,Low,Completed,2026-10-16,60,2026-10-07,2026-10-20
+12,Call family,,Personal,Medium,Completed,2026-10-13,20,2026-10-08,2026-10-13
+13,Summarise class notes,,Study,Low,Completed,2026-10-15,15,2026-10-09,2026-10-09
+14,Update project plan,,Work,Medium,Completed,2026-10-14,15,2026-10-10,2026-10-19
+15,Doctor check-up,,Health,Medium,Completed,2026-10-18,90,2026-10-11,2026-10-15
+16,Book appointment,,Personal,Medium,Completed,2026-10-16,90,2026-10-12,2026-10-19
+17,Complete Pandas exercises,,Study,Low,Completed,2026-10-24,60,2026-10-13,2026-10-13
+18,Prepare weekly status report,,Work,High,Completed,2026-10-21,45,2026-10-15,2026-10-25
+19,Solve mock test,,Study,High,Completed,2026-10-17,15,2026-10-16,2026-10-18
+20,Fix reported bug,,Work,Low,Completed,2026-11-01,90,2026-10-19,2026-10-28
+21,Sleep schedule check,,Health,Medium,Completed,2026-10-28,60,2026-10-20,2026-10-31
+22,File reimbursement,,Finance,Medium,Completed,2026-10-28,30,2026-10-20,2026-10-27
+23,Yoga session,,Health,Low,Completed,2026-11-02,15,2026-10-22,2026-10-22
+24,Clean the room,,Personal,High,Completed,2026-10-25,15,2026-10-22,2026-10-27
+25,Buy groceries,,Personal,High,Completed,2026-10-29,90,2026-10-22,2026-10-28
+26,Practice SQL queries,,Study,Medium,Completed,2026-10-31,120,2026-10-23,2026-10-28
+27,Revise Python functions,,Study,High,Pending,2026-11-07,60,2026-10-24,
+28,Practice SQL queries,,Study,Medium,Completed,2026-11-02,20,2026-10-26,2026-11-03
+29,File reimbursement,,Finance,High,In Progress,2026-10-30,60,2026-10-28,
+30,Summarise class notes,,Study,Low,Completed,2026-11-06,30,2026-10-28,2026-11-06
+31,Solve mock test,,Study,High,Completed,2026-11-05,90,2026-10-30,2026-11-03
+32,Yoga session,,Health,High,Completed,2026-11-03,15,2026-10-31,2026-11-03
+33,Sleep schedule check,,Health,High,Completed,2026-11-12,15,2026-11-01,2026-11-05
+34,Gym workout,,Health,High,Completed,2026-11-07,60,2026-11-01,2026-11-11
+35,Meal prep,,Health,High,Pending,2026-11-08,15,2026-11-06,
+36,Read statistics chapter,,Study,Medium,Completed,2026-11-14,60,2026-11-07,2026-11-19
+37,Prepare weekly status report,,Work,High,Completed,2026-11-11,15,2026-11-08,2026-11-17
+38,Watch ML lecture,,Study,High,Completed,2026-11-12,60,2026-11-11,2026-11-11
+39,Buy groceries,,Personal,High,Completed,2026-11-15,120,2026-11-12,2026-11-12
+40,Pay electricity bill,,Finance,Low,Pending,2026-11-23,60,2026-11-14,
+41,Meal prep,,Health,Low,Completed,2026-11-28,15,2026-11-15,2026-11-17
+42,Renew subscription,,Personal,High,Completed,2026-11-24,60,2026-11-17,2026-11-17
+43,Update savings sheet,,Finance,Medium,Completed,2026-11-23,15,2026-11-17,2026-11-18
+44,Track monthly expenses,,Finance,Low,Pending,2026-11-27,90,2026-11-17,
+45,Morning run,,Health,High,Completed,2026-11-28,15,2026-11-19,2026-11-24
+46,Update project plan,,Work,High,In Progress,2026-11-29,20,2026-11-20,
+47,Doctor check-up,,Health,Medium,Completed,2026-11-29,15,2026-11-20,2026-12-02
+48,Reply to emails,,Other,Low,Completed,2026-12-03,90,2026-11-21,2026-11-28
+49,Summarise class notes,,Study,Low,Completed,2026-12-06,90,2026-11-23,2026-11-25
+50,Prepare weekly status report,,Work,High,Completed,2026-11-25,15,2026-11-23,2026-11-24
+51,Practice SQL queries,,Study,Medium,Completed,2026-11-30,90,2026-11-24,2026-12-04
+52,Write meeting notes,,Work,Low,Completed,2026-12-04,20,2026-11-24,2026-12-06
+53,Solve mock test,,Study,Medium,Pending,2026-11-29,90,2026-11-24,
+54,Watch ML lecture,,Study,Low,Completed,2026-11-29,90,2026-11-27,2026-12-02
+55,Solve mock test,,Study,High,Pending,2026-11-28,45,2026-11-27,
+56,Doctor check-up,,Health,Medium,Completed,2026-12-06,15,2026-11-28,2026-12-01
+57,Book appointment,,Personal,Low,Pending,2026-12-10,20,2026-11-29,
+58,Gym workout,,Health,Low,Pending,2026-12-10,60,2026-11-29,
+59,Backup laptop,,Other,Low,Completed,2026-12-12,90,2026-11-30,2026-12-01
+60,Call family,,Personal,High,Completed,2026-12-02,60,2026-11-30,2026-12-04
+61,Send invoice to client,,Work,Low,Pending,2026-12-13,20,2026-12-01,
+62,Gym workout,,Health,High,Completed,2026-12-03,30,2026-12-02,2026-12-04
+63,Practice SQL queries,,Study,Low,Pending,2026-12-15,15,2026-12-02,
+64,Send invoice to client,,Work,Low,Completed,2026-12-17,90,2026-12-04,2026-12-06
+65,Solve mock test,,Study,Medium,Pending,2026-12-10,20,2026-12-04,
+66,Fix reported bug,,Work,Low,In Progress,2026-12-15,30,2026-12-04,
+67,Client call follow-up,,Work,Low,Pending,2026-12-15,45,2026-12-05,
+68,Write meeting notes,,Work,High,Pending,2026-12-06,45,2026-12-05,
+69,Yoga session,,Health,Low,In Progress,2026-12-17,60,2026-12-05,
+70,Book appointment,,Personal,Low,Pending,2026-12-18,20,2026-12-05,
+71,Submit lab report,,Study,High,Completed,2026-12-07,60,2026-12-06,2026-12-06
+73,Renew gym plan,,Health,Low,Pending,2027-02-01,30,2026-12-06,
+74,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,,Other,Low,Pending,2026-12-20,30,2026-12-06,
+75,Tiny task,,Other,Low,Pending,2026-12-20,1,2026-12-06,
+76,Day-long task,,Other,Low,Pending,2026-12-20,1440,2026-12-06,
+77,Due today,,Work,High,Pending,2026-12-06,30,2026-12-06,

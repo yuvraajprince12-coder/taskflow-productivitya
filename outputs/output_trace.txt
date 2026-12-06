@@ -1,0 +1,150 @@
+TaskFlow demo - reference date 2026-12-06 - 70 tasks loaded from data/tasks.json
+
+=== 1. DISPLAY: open tasks sorted by priority =========================
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 29  File reimbursement               Finance   High     In Progress 2026-10-30 !
+ 27  Revise Python functions          Study     High     Pending     2026-11-07 !
+ 35  Meal prep                        Health    High     Pending     2026-11-08 !
+ 55  Solve mock test                  Study     High     Pending     2026-11-28 !
+ 46  Update project plan              Work      High     In Progress 2026-11-29 !
+ 68  Write meeting notes              Work      High     Pending     2026-12-06
+ 53  Solve mock test                  Study     Medium   Pending     2026-11-29 !
+ 65  Solve mock test                  Study     Medium   Pending     2026-12-10
+
+8 task(s).  '!' = overdue
+
+=== 2. ADD: valid tasks (priority is suggested from the due date) =====
+[OK]       add 'Submit lab report' due 2026-12-07  -> #71 priority=High
+[OK]       add 'Plan holiday budget' due 2026-12-18  -> #72 priority=Low
+[OK]       add 'Renew gym plan' due 2027-02-01  -> #73 priority=Low
+
+=== 3. INVALID INPUT: every case is rejected with a clear message =====
+[REJECTED] empty title
+           reason: title must be 1-80 characters (got 0)
+[REJECTED] unknown category 'Hobby'
+           reason: category must be one of ['Work', 'Study', 'Personal', 'Health', 'Finance', 'Other'], got 'Hobby'
+[REJECTED] bad date format 06/12/2026
+           reason: due_date must be a real date in YYYY-MM-DD format, got '06/12/2026'
+[REJECTED] impossible date 2026-02-30
+           reason: due_date must be a real date in YYYY-MM-DD format, got '2026-02-30'
+[REJECTED] due date in the past
+           reason: due_date 2026-11-01 is in the past
+[REJECTED] minutes = 'abc'
+           reason: estimated_minutes must be a whole number, got 'abc'
+[REJECTED] priority 'Urgent'
+           reason: priority must be one of ['Low', 'Medium', 'High'], got 'Urgent'
+
+=== 4. BOUNDARY VALUES ================================================
+[OK]       title with exactly 80 characters  -> #74
+[REJECTED] title with 81 characters
+           reason: title must be 1-80 characters (got 81)
+[OK]       estimated minutes = 1 (minimum)  -> #75
+[OK]       estimated minutes = 1440 (maximum)  -> #76
+[REJECTED] estimated minutes = 0
+           reason: estimated_minutes must be between 1 and 1440
+[REJECTED] estimated minutes = 1441
+           reason: estimated_minutes must be between 1 and 1440
+[OK]       due date = today (allowed)  -> #77
+
+=== 5. UPDATE / COMPLETE / DELETE =====================================
+[OK]       update #71: priority -> High  -> High
+[REJECTED] update #71: bad status 'Done'
+           reason: status must be one of ['Pending', 'In Progress', 'Completed'], got 'Done'
+[OK]       complete #71  -> completed_at=2026-12-06
+[OK]       delete #72  -> deleted 'Plan holiday budget'
+[REJECTED] delete #9999 (does not exist)
+           reason: No task with id 9999
+[REJECTED] complete task id 'abc'
+           reason: task id must be a whole number, got 'abc'
+
+=== 6. SEARCH =========================================================
+search keyword 'report':
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+  4  Fix reported bug                 Work      High     Completed   2026-10-01
+  8  Fix reported bug                 Work      High     Completed   2026-10-06
+ 18  Prepare weekly status report     Work      High     Completed   2026-10-21
+ 20  Fix reported bug                 Work      Low      Completed   2026-11-01
+ 37  Prepare weekly status report     Work      High     Completed   2026-11-11
+ 50  Prepare weekly status report     Work      High     Completed   2026-11-25
+
+6 task(s).  '!' = overdue
+
+search --category Finance --status Pending:
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 40  Pay electricity bill             Finance   Low      Pending     2026-11-23 !
+ 44  Track monthly expenses           Finance   Low      Pending     2026-11-27 !
+
+2 task(s).  '!' = overdue
+
+search --overdue:
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 29  File reimbursement               Finance   High     In Progress 2026-10-30 !
+ 27  Revise Python functions          Study     High     Pending     2026-11-07 !
+ 35  Meal prep                        Health    High     Pending     2026-11-08 !
+ 40  Pay electricity bill             Finance   Low      Pending     2026-11-23 !
+ 44  Track monthly expenses           Finance   Low      Pending     2026-11-27 !
+ 55  Solve mock test                  Study     High     Pending     2026-11-28 !
+ 46  Update project plan              Work      High     In Progress 2026-11-29 !
+ 53  Solve mock test                  Study     Medium   Pending     2026-11-29 !
+
+8 task(s).  '!' = overdue
+
+=== 7. STORAGE FAILURES: handled, never a crash =======================
+[REJECTED] load a corrupt JSON file
+           reason: broken.json is not valid JSON (Expecting ',' delimiter, line 1). A backup was saved as broken.corrupt.json.
+           (backup saved: broken.corrupt.json)
+[REJECTED] load JSON containing an invalid record
+           reason: category must be one of ['Work', 'Study', 'Personal', 'Health', 'Finance', 'Other'], got 'Zzz'
+
+=== 8. PRODUCTIVITY REPORT (Pandas) ===================================
+============================================================
+ PRODUCTIVITY REPORT  (2026-12-06)
+============================================================
+ Total tasks                 76
+ Completed                   53
+ Open                        23
+ Completion rate pct         69.7
+ Overdue                     8
+ On time rate pct            62.3
+ Avg days to complete        5.0
+ Completed last 7 days       10
+ Minutes completed           2720
+ Most productive weekday     Tue
+ Busiest category            Work
+
+ Tasks by category
+status    Pending  In Progress  Completed  total  completion_pct
+category                                                        
+Work            4            2         13     19            68.4
+Study           5            0         13     18            72.2
+Personal        2            0          8     10            80.0
+Health          3            1         14     18            77.8
+Finance         2            1          2      5            40.0
+Other           3            0          3      6            50.0
+
+ Priority vs status
+status    Pending  In Progress  Completed
+priority                                 
+Low            12            2         16
+Medium          2            0         15
+High            5            2         22
+
+ Insights
+  - You have completed 53 of 76 tasks (69.7%).
+  - 62.3% of completed tasks were finished on or before the due date.
+  - Attention: 8 open task(s) are overdue.
+  - Strongest category: Personal (80.0% done); weakest: Finance (40.0%).
+  - Most productive weekday is Tue; tasks take 5.0 days on average.
+  - Weekly completions are trending up (4.5 -> 5.0 per week over the last 4 weeks).
+
+=== 9. CHARTS + CSV EXPORT ============================================
+saved outputs/charts/1_completion_trend.png
+saved outputs/charts/2_category_status.png
+saved outputs/charts/3_priority_mix.png
+saved outputs/charts/4_weekday_productivity.png
+saved outputs/charts/0_dashboard.png
+exported outputs/tasks_export.csv

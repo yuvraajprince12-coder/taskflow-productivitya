@@ -1,0 +1,35 @@
+test_category_table_handles_empty_categories (tests.test_taskflow.TestAnalytics.test_category_table_handles_empty_categories) ... ok
+test_report_text_and_empty_case (tests.test_taskflow.TestAnalytics.test_report_text_and_empty_case) ... ok
+test_summary_metrics (tests.test_taskflow.TestAnalytics.test_summary_metrics) ... ok
+test_weekly_completions_sum (tests.test_taskflow.TestAnalytics.test_weekly_completions_sum) ... ok
+test_add_assigns_incrementing_ids_and_auto_priority (tests.test_taskflow.TestManager.test_add_assigns_incrementing_ids_and_auto_priority) ... ok
+test_add_today_is_allowed_but_yesterday_is_not (tests.test_taskflow.TestManager.test_add_today_is_allowed_but_yesterday_is_not) ... ok
+test_complete_sets_and_clears_completion_date (tests.test_taskflow.TestManager.test_complete_sets_and_clears_completion_date) ... ok
+test_delete (tests.test_taskflow.TestManager.test_delete) ... ok
+test_failed_add_does_not_change_data (tests.test_taskflow.TestManager.test_failed_add_does_not_change_data) ... ok
+test_invalid_update_leaves_task_unchanged (tests.test_taskflow.TestManager.test_invalid_update_leaves_task_unchanged) ... ok
+test_missing_task_errors (tests.test_taskflow.TestManager.test_missing_task_errors) ... ok
+test_persistence_roundtrip (tests.test_taskflow.TestManager.test_persistence_roundtrip) ... ok
+test_search_filters (tests.test_taskflow.TestManager.test_search_filters) ... ok
+test_sorting (tests.test_taskflow.TestManager.test_sorting) ... ok
+test_update_fields (tests.test_taskflow.TestManager.test_update_fields) ... ok
+test_completed_requires_completion_date (tests.test_taskflow.TestModelValidation.test_completed_requires_completion_date) ... ok
+test_invalid_choices_rejected (tests.test_taskflow.TestModelValidation.test_invalid_choices_rejected) ... ok
+test_invalid_dates_rejected (tests.test_taskflow.TestModelValidation.test_invalid_dates_rejected) ... ok
+test_invalid_id_rejected (tests.test_taskflow.TestModelValidation.test_invalid_id_rejected) ... ok
+test_minutes_boundaries (tests.test_taskflow.TestModelValidation.test_minutes_boundaries) ... ok
+test_priority_rule_boundaries (tests.test_taskflow.TestModelValidation.test_priority_rule_boundaries) ... ok
+test_title_length_boundaries (tests.test_taskflow.TestModelValidation.test_title_length_boundaries) ... ok
+test_valid_task_is_normalised (tests.test_taskflow.TestModelValidation.test_valid_task_is_normalised) ... ok
+test_corrupt_json_raises_storage_error_and_backs_up (tests.test_taskflow.TestStorage.test_corrupt_json_raises_storage_error_and_backs_up) ... ok
+test_csv_errors (tests.test_taskflow.TestStorage.test_csv_errors) ... ok
+test_csv_export_import_roundtrip (tests.test_taskflow.TestStorage.test_csv_export_import_roundtrip) ... ok
+test_missing_file_means_empty_store (tests.test_taskflow.TestStorage.test_missing_file_means_empty_store) ... ok
+test_record_with_bad_data_is_reported_on_load (tests.test_taskflow.TestStorage.test_record_with_bad_data_is_reported_on_load) ... ok
+test_unwritable_location_raises_storage_error (tests.test_taskflow.TestStorage.test_unwritable_location_raises_storage_error) ... ok
+test_wrong_structure_rejected (tests.test_taskflow.TestStorage.test_wrong_structure_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.035s
+
+OK

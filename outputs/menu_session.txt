@@ -1,0 +1,107 @@
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 1
+Title: Prepare viva presentation
+Category ['Work', 'Study', 'Personal', 'Health', 'Finance', 'Other']: Study
+Due date (YYYY-MM-DD): 12/12/2026
+  ! due_date must be a real date in YYYY-MM-DD format, got '12/12/2026'
+Due date (YYYY-MM-DD): 2026-12-12
+Priority ['Low', 'Medium', 'High'] (Enter = auto): 
+Estimated minutes (1-1440) [30]: 90
+  ✓ Added task #71 (Medium priority).
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 1
+Title: 
+  ! This field is required.
+Title: Buy gift
+Category ['Work', 'Study', 'Personal', 'Health', 'Finance', 'Other']: Personal
+Due date (YYYY-MM-DD): 2026-12-20
+Priority ['Low', 'Medium', 'High'] (Enter = auto): Urgent
+  ! priority must be one of ['Low', 'Medium', 'High'], got 'Urgent'
+Priority ['Low', 'Medium', 'High'] (Enter = auto): Low
+Estimated minutes (1-1440) [30]: 
+  ✓ Added task #72 (Low priority).
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 5
+Keyword: viva
+Category: 
+Status: 
+Priority: 
+ ID  Title                            Category  Priority Status      Due       
+-------------------------------------------------------------------------------
+ 71  Prepare viva presentation        Study     Medium   Pending     2026-12-12
+
+1 task(s).  '!' = overdue
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 6
+Task id: 71
+  ✓ 'Prepare viva presentation' completed on 2026-12-06.
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 6
+Task id: 500
+  ! No task with id 500
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: abc
+  ! Invalid option - enter a number from 0 to 9.
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 4
+Task id to delete: 72
+Delete 'Buy gift'? (y/n) [n]: n
+
+================ TaskFlow ================
+ 1  Add task            6  Mark complete
+ 2  View all tasks      7  Productivity report
+ 3  Update task         8  Generate charts
+ 4  Delete task         9  Export to CSV
+ 5  Search tasks        0  Exit
+===========================================
+Choose an option: 0
+Goodbye!
